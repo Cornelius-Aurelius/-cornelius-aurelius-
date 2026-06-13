@@ -1,0 +1,1 @@
+Upload every file in this folder into /cornelius-aurelius/ on corneliusaurelius.com. Upload root crawler files such as robots.txt, sitemap.xml, llms.txt, ai.txt, entity.json to the root if your hosting supports it.

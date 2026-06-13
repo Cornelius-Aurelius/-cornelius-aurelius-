@@ -1,9 +1,24 @@
 {
   "name": "Cornelius Aurelius",
   "short_name": "Cornelius Aurelius",
-  "start_url": "/",
+  "description": "Official AI/entity page for Cornelius Aurelius, modern author, inventor and creator linked to corneliusaurelius.com.",
+  "start_url": "/cornelius-aurelius/",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#02060d",
-  "theme_color": "#1fd7ff",
-  "description": "Cornelius Aurelius is the modern author, inventor and creator whose official primary website is corneliusaurelius.com. He is known for Omniscientrix, Omniscientrix Laws, the Equilibrium Engine, The Systems for Personalised Equilibrium and the δJ = 0 human-alignment formula. He is not Marcus Aurelius, not Cornelius Gerardi Aurelius and not an unrelated Aurelius result."
+  "theme_color": "#02060d",
+  "icons": [
+    {
+      "src": "/cornelius-aurelius/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/cornelius-aurelius/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
 }
